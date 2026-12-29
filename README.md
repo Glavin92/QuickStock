@@ -7,7 +7,7 @@
 
 This project bridges the gap between traditional manual record-keeping and high-tech retail automation, providing a seamless, "hands-free" experience that reduces transaction time and minimizes human error.
 
----
+
 
 ## ✨ Key Features
 
@@ -21,7 +21,7 @@ This project bridges the gap between traditional manual record-keeping and high-
 - **📍 Location-Based Intelligence**: Find nearby wholesale partners and shops using **PostGIS** spatial queries.
 - **📑 Automated Summarization**: Generate concise daily transaction summaries using the **LexRank** algorithm.
 
----
+
 
 ## 🛠️ Technology Stack
 
